@@ -5,3 +5,4 @@ Working with your team, answer as many of the following questions as you can.
 3. What is the room number of the closet in the open computer lab (KEC 132)?
 4. Which room(s) in KEC (other than KEC 119) has a robot or robots in it?
 5. What was the building now known as the Kinsley Engineering Center before it became part of York College? (Hint: look at the front of the building.)
+6. Explain the naming scheme of the Linux cluster computers (in the back of KEC 119.)
